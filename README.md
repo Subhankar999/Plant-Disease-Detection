@@ -5,7 +5,7 @@ A web app that detects plant leaf diseases from a photo. Upload a leaf image and
 
 Built with **PyTorch** and **Streamlit**.
 
-**Live demo:** https://disease-prediction-model-ggzwp9wacnaupym32slplu.streamlit.app/
+**Live :** https://disease-prediction-model-ggzwp9wacnaupym32slplu.streamlit.app/
 
 ## Features
 
