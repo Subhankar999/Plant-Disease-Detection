@@ -1,0 +1,9 @@
+
+torch
+torchvision
+pydantic
+numpy
+pandas
+fastapi
+uvicorn
+pillow
