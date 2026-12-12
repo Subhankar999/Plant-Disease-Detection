@@ -81,5 +81,5 @@ Built with **PyTorch** and **Streamlit**.
 
 ## Tech stack
 
-Python · PyTorch · torchvision · Streamlit · Pillow · pandas ·Fast API
+Python · PyTorch(CNN) · torchvision · Streamlit · Pillow · pandas ·Fast API
 
